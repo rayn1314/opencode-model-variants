@@ -2,7 +2,7 @@
   "name": "opencode-model-variants",
   "version": "1.0.0",
   "description": "Give your OpenCode custom providers the official treatment: reasoning tiers, capabilities and context windows from models.dev — zero per-model config.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "rayn",
   "type": "module",
   "main": "./src/index.js",

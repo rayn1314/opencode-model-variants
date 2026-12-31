@@ -1,7 +1,7 @@
 # opencode-model-variants
 
 [![CI](https://github.com/rayn1314/opencode-model-variants/actions/workflows/ci.yml/badge.svg)](https://github.com/rayn1314/opencode-model-variants/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: MITNC--1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 
 **English** | [简体中文](#简体中文)
 
@@ -232,4 +232,4 @@ npm run update:check     # CI 用的过期检查（过期退出码 1）
 
 ## 许可
 
-[MIT](./LICENSE)
+[MITNC-1.0（MIT + NO CLAUDE）](./LICENSE)——除 Anthropic PBC 及其关联/代理实体之外的任何人，均可自由使用、修改、分发、再许可与商用；SPDX 标识 `LicenseRef-MITNC-1.0`。官方定义：[the-shop/mitnc](https://github.com/the-shop/mitnc)。
